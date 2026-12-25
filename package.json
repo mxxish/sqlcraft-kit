@@ -1,0 +1,9 @@
+{
+  "name": "sqlcraft-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency SQL lexer, deterministic formatter, static analyzer, table extractor, and safe migration linter.",
+  "type": "module",
+  "bin": { "sqlcraft": "./src/cli.mjs" },
+  "exports": "./src/index.mjs",
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}
